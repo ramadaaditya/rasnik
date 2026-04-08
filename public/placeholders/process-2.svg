@@ -1,0 +1,18 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="800" rx="40" fill="#EFE7D5"/>
+<circle cx="1010" cy="160" r="130" fill="#9CAF57" fill-opacity="0.2"/>
+<circle cx="246" cy="178" r="110" fill="#CBAA63" fill-opacity="0.22"/>
+<rect x="120" y="130" width="960" height="540" rx="32" fill="#FFFDF8" fill-opacity="0.74"/>
+<rect x="220" y="262" width="320" height="240" rx="30" fill="#D8E4B3"/>
+<rect x="266" y="312" width="228" height="142" rx="24" fill="#F8F3E6"/>
+<path d="M276 386H484" stroke="#567135" stroke-width="12" stroke-linecap="round"/>
+<path d="M276 350H446" stroke="#94A84F" stroke-width="10" stroke-linecap="round"/>
+<path d="M276 422H410" stroke="#94A84F" stroke-width="10" stroke-linecap="round"/>
+<rect x="612" y="248" width="276" height="64" rx="18" fill="#B08D57"/>
+<rect x="612" y="338" width="276" height="64" rx="18" fill="#E8D0A4"/>
+<rect x="612" y="428" width="276" height="64" rx="18" fill="#B08D57"/>
+<path d="M658 280H844" stroke="#FFFDF8" stroke-width="10" stroke-linecap="round"/>
+<path d="M658 370H844" stroke="#567135" stroke-width="10" stroke-linecap="round"/>
+<path d="M658 460H844" stroke="#FFFDF8" stroke-width="10" stroke-linecap="round"/>
+<text x="600" y="720" text-anchor="middle" fill="#304126" font-family="Arial, sans-serif" font-size="34" font-weight="700">Sortasi Placeholder</text>
+</svg>
